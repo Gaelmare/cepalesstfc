@@ -1,2 +1,10 @@
 *.jar
 build/
+
+# gradle
+.gradle/
+run/
+.idea/
+*.iml
+!gradle/wrapper/gradle-wrapper.jar
+.vscode/

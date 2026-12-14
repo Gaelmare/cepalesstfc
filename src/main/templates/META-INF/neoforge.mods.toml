@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "${mod_license}"
+
+[[mods]]
+    modId = "${mod_id}"
+    version = "${mod_version}"
+    displayName = "${mod_name}"
+    authors = "${mod_authors}"
+    logoFile = "pack.png"
+    description = '''${mod_description}'''
+
+# Assets live in resourcepacks/cepalesstfc and are registered as their own built-in resource pack
+# (see CepalessTFC.java), so they can be ordered against other resource packs. Only data/ loads
+# through the shared mod resources, and ordering AFTER keeps it above TFC's.
+[[dependencies.${mod_id}]]
+    modId = "tfc"
+    type = "required"
+    versionRange = "${tfc_version_range}"
+    ordering = "AFTER"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[${minecraft_version}]"
+    ordering = "NONE"
+    side = "BOTH"

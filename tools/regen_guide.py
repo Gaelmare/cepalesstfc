@@ -11,7 +11,7 @@ import sys
 
 TFC, PACK = sys.argv[1], sys.argv[2]
 BOOK = f"{TFC}/src/main/resources/assets/tfc/patchouli_books/field_guide/en_us/entries"
-OUT_B = f"{PACK}/src/assets/tfc/patchouli_books/field_guide/en_us/entries"
+OUT_B = f"{PACK}/src/main/resources/resourcepacks/cepalesstfc/assets/tfc/patchouli_books/field_guide/en_us/entries"
 
 
 def override(rel, subs):
